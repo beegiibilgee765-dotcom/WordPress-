@@ -184,7 +184,3 @@ git push origin main
 ## Final Goal
 
 Build a completely independent website using Node.js and JSON, reusing the valuable content and images from the old WordPress website Without requiring a permanent MySQL/SQL database.
-
-
-
-ds
